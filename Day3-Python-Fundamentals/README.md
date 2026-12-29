@@ -1,5 +1,9 @@
-# Day 3: Python Fundamentals
+# Day 3 – Python Fundamentals
 
-Student: DEVANISANTH A
+## Work completed
 
-Practice materials. Record your own results and reflection after completing the activity.
+Practised variables, type conversion, operators, string formatting and list calculations.
+
+## What I learned
+
+Learned how to work with different data types and calculate mean and maximum values.
