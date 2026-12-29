@@ -1,9 +1,28 @@
-# Day 2 – Environment Setup
+# Day 2 – Development Environment Setup
 
-## Work completed
+## Objective
+Check that Python and the development tools are available from the terminal.
 
-Set up the Python development environment and checked available development tools.
+## Topics Covered
+- Python interpreter
+- Integrated terminal
+- pip and Git
+- Jupyter Notebook
+- Visual Studio Code
+- System architecture
 
-## What I learned
+## Activities
+1. Open the day folder in a terminal.
+2. Run `python verify.py`.
+3. Identify the Python version and system architecture.
+4. Check which tools the script finds on PATH.
+5. Compare the arithmetic output with your own calculation.
 
-Learned how to verify Python, pip, Git and development tool availability.
+## Practical Exercise
+File: `verify.py`
+
+## Expected Learning Outcome
+Read the verification output and identify tools that the terminal cannot locate.
+
+## Completion Status
+In Progress
