@@ -1,9 +1,28 @@
 # Day 1 – Baseline Assessment
 
-## Work completed
+## Objective
+Review foundational Python programming and logical reasoning.
 
-Practised baseline questions on Python and programming logic.
+## Topics Covered
+- Variables
+- Integer and floating-point types
+- Input and output
+- Type conversion
+- Booleans
+- Loops
+- Mean calculation
+- Logical operators
 
-## What I learned
+## Activities
+1. Review Python fundamentals.
+2. Work through the baseline notebook questions.
+3. Review reasoning and data literacy concepts.
 
-Revised variables, data types, Boolean expressions and basic problem-solving.
+## Quiz
+File: `baseline.ipynb`
+
+## Expected Learning Outcome
+Identify foundational programming concepts and apply basic reasoning.
+
+## Completion Status
+In Progress
