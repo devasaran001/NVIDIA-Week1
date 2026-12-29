@@ -1,5 +1,9 @@
-# Day 2: Environment Setup
+# Day 2 – Environment Setup
 
-Student: DEVANISANTH A
+## Work completed
 
-Practice materials. Record your own results and reflection after completing the activity.
+Set up the Python development environment and checked available development tools.
+
+## What I learned
+
+Learned how to verify Python, pip, Git and development tool availability.
