@@ -1,9 +1,7 @@
 # Day 3 – Python Fundamentals
 
-## Objective
-Use Python data types and built-in functions to summarize a list of numbers.
-
 ## Topics Covered
+
 - Variables and types
 - Integer conversion
 - Lists
@@ -11,17 +9,12 @@ Use Python data types and built-in functions to summarize a list of numbers.
 - Comparison and logical operators
 - Mean and maximum
 
-## Activities
-1. Find where the script converts a string to an integer.
-2. Predict the mean and maximum of the five values.
-3. Run `python fundamentals.py` and compare the output with your prediction.
-4. Change one value and explain which results change.
+## Practical Work
 
-## Practical Exercise
-File: `fundamentals.py`
+Practised variables, type conversion, operators, string formatting and list calculations.
 
-## Expected Learning Outcome
-Calculate a mean and maximum, format the output and check that the list length matches the expected count.
+[`fundamentals.py`](fundamentals.py)
 
-## Completion Status
+## Status
+
 In Progress
