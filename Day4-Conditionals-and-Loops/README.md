@@ -1,5 +1,9 @@
-# Day 4: Conditionals and Loops
+# Day 4 – Conditionals and Loops
 
-Student: DEVANISANTH A
+## Work completed
 
-Practice materials. Record your own results and reflection after completing the activity.
+Worked through five exercises on conditions and loops.
+
+## What I learned
+
+Improved understanding of decision-making, iteration and basic problem-solving.
