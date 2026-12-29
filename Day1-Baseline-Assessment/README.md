@@ -1,5 +1,9 @@
-# Day 1: Baseline Assessment
+# Day 1 – Baseline Assessment
 
-Student: DEVANISANTH A
+## Work completed
 
-Practice materials. Record your own results and reflection after completing the activity.
+Practised baseline questions on Python and programming logic.
+
+## What I learned
+
+Revised variables, data types, Boolean expressions and basic problem-solving.
