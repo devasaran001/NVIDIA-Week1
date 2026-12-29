@@ -1,9 +1,26 @@
 # Day 5 – GitHub Setup
 
-## Work completed
+## Objective
+Organize the weekly project and document its progress in GitHub.
 
-Organized the Week 1 project into daily folders and documented the activities on GitHub.
+## Topics Covered
+- Repository structure
+- Markdown
+- Python exclusions
+- Version control
+- Learning logs
 
-## What I learned
+## Activities
+1. Compare the main README with the daily folders.
+2. Review the patterns in `.gitignore`.
+3. Record the exercises and observations in the learning log.
+4. Review the changes before committing the log.
 
-Learned repository organization, README documentation and Python file exclusions.
+## Practical Exercise
+File: `learning-log.md`
+
+## Expected Learning Outcome
+Organize a repository, explain which files Git ignores and write a clear progress entry.
+
+## Completion Status
+In Progress
